@@ -7,6 +7,7 @@ schema_get_files_info = {
         "description": "Lists files in a specified directory relative to the working directory, providing file size and directory status",
         "parameters": {
             "type": "object",
+            "required": ["directory"],
             "properties": {
                 "directory": {
                     "type": "string",
